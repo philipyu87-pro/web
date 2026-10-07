@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>茶杯头 · 军械库与关卡指南 | 跑酷关卡 · 武器 · 护符 · 必杀技</title>
+<meta name="description" content="茶杯头（Cuphead）军械库与关卡指南：6 个跑酷关卡解析、9 把武器数据、11 个护符效果、3 个必杀技与陵墓解锁方式。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Rye&family=Abril+Fatface&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="ticker">
+  <div class="ticker-track">
+    <span>✦ 6 个跑酷关卡 ✦ 9 把武器 ✦ 11 个护符 ✦ 3 个必杀技 ✦ 格挡 · 冲刺 · 走位 ✦ THE ARSENAL &amp; STAGE GUIDE ✦</span>
+    <span>✦ 6 个跑酷关卡 ✦ 9 把武器 ✦ 11 个护符 ✦ 3 个必杀技 ✦ 格挡 · 冲刺 · 走位 ✦ THE ARSENAL &amp; STAGE GUIDE ✦</span>
+  </div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-cup" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="34" height="34">
+          <ellipse cx="20" cy="24" rx="13" ry="11" fill="#f7e9cd" stroke="#221a14" stroke-width="2.4"/>
+          <path d="M7 22c-4 0-4 8 0 8" fill="none" stroke="#221a14" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M16 13c0-4 4-6 4-6" fill="none" stroke="#221a14" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M12 24c2 3 6 3 8 0" fill="none" stroke="#221a14" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="15" cy="21" r="1.6" fill="#221a14"/><circle cx="25" cy="21" r="1.6" fill="#221a14"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <b>茶杯头</b>
+        <i>CUPHEAD · 军械库</i>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="#stages">跑酷关卡</a>
+      <a href="#weapons">武器</a>
+      <a href="#charms">护符</a>
+      <a href="#supers">必杀技</a>
+      <a href="index.html">BOSS 图鉴 →</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero hero-sm" id="top">
+  <div class="sunburst" aria-hidden="true"></div>
+  <div class="hero-inner hero-inner-solo">
+    <div class="hero-copy">
+      <p class="eyebrow">ARSENAL &amp; STAGE GUIDE · 装备与关卡全解</p>
+      <h1 class="title">
+        <span class="title-cn">军械库</span>
+        <span class="title-en">ARSENAL</span>
+      </h1>
+      <p class="subtitle">跑酷关卡 · 武器 · 护符 · 必杀技</p>
+      <p class="lede">
+        BOSS 之外，《茶杯头》的另一半是<b>装备与关卡</b>：六张横版跑酷关是金币的唯一产地，
+        波克林商店里的 <b>9 把武器</b> 决定了你的输出曲线，<b>11 个护符</b> 决定容错与节奏，
+        而三座陵墓换来的 <b>必杀技</b> 往往是一场硬仗的胜负手。
+      </p>
+      <div class="hero-stats">
+        <div class="stat"><b data-count="6">0</b><span>跑酷关卡</span></div>
+        <div class="stat"><b data-count="9">0</b><span>把武器</span></div>
+        <div class="stat"><b data-count="11">0</b><span>个护符</span></div>
+        <div class="stat"><b data-count="3">0</b><span>个必杀技</span></div>
+      </div>
+      <div class="hero-btns">
+        <a class="btn btn-red" href="#stages">查看跑酷关卡 →</a>
+        <a class="btn btn-ghost" href="#weapons">武器一览</a>
+      </div>
+    </div>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+</section>
+
+<!-- 跑酷关卡 -->
+<main class="roster" id="stages">
+  <div class="roster-head">
+    <h2 class="section-title"><span>跑酷关卡 · RUN 'N GUN</span></h2>
+    <p class="section-sub">本体共 6 关（每岛 2 关），DLC 未加入此类关卡。点击卡片查看分段、敌人与打法。</p>
+  </div>
+
+  <div class="info-card">
+    <p class="info-lead" id="rgIntro"></p>
+    <div class="info-grid" id="rgRules"></div>
+  </div>
+
+  <div class="grid grid-rg" id="rgGrid"></div>
+</main>
+
+<!-- 武器 -->
+<section class="roster alt" id="weapons">
+  <div class="roster-head">
+    <h2 class="section-title"><span>武器 · WEAPONS</span></h2>
+    <p class="section-sub">波克林商店售价统一 4 金币。DPS 条按实测满命中计算，仅作横向参考。</p>
+  </div>
+  <div class="grid grid-weapon" id="weaponGrid"></div>
+</section>
+
+<!-- 护符 -->
+<section class="roster" id="charms">
+  <div class="roster-head">
+    <h2 class="section-title"><span>护符 · CHARMS</span></h2>
+    <p class="section-sub">本体 7 个购于波克林商店，DLC 新增 4 个（含圣杯小姐与三件遗物）。</p>
+  </div>
+  <div class="grid grid-charm" id="charmGrid"></div>
+</section>
+
+<!-- 必杀技 -->
+<section class="roster alt" id="supers">
+  <div class="roster-head">
+    <h2 class="section-title"><span>必杀技 · SUPER ARTS</span></h2>
+    <p class="section-sub">攒满 5 张卡即可释放；三座陵墓各解锁一个。</p>
+  </div>
+
+  <div class="info-card">
+    <p class="info-lead" id="mausIntro"></p>
+    <div class="info-grid" id="mausList"></div>
+  </div>
+
+  <div class="super-grid" id="superGrid"></div>
+
+  <h3 class="sub-head">补充 · 特殊必杀</h3>
+  <div class="super-grid" id="superExtra"></div>
+</section>
+
+<footer class="foot">
+  <div class="foot-inner">
+    <span>茶杯头 CUPHEAD · 军械库与关卡指南</span>
+    <span class="dot">●</span>
+    <span>Fan-made compendium · 非官方资料站</span>
+    <span class="dot">●</span>
+    <span>Cuphead © Studio MDHR</span>
+  </div>
+</footer>
+
+<!-- 关卡详情弹层 -->
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-close" data-close aria-label="关闭">✕</button>
+    <div class="modal-nav">
+      <button id="prevBtn" class="nav-btn">← 上一关</button>
+      <span id="modalIndex" class="modal-index"></span>
+      <button id="nextBtn" class="nav-btn">下一关 →</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="arsenal.js"></script>
+<script src="icon-images.js"></script>
+<script src="arsenal-view.js"></script>
+</body>
+</html>
